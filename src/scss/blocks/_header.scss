@@ -1,0 +1,29 @@
+@use "/src/scss/utils/_variables.scss" as *;
+
+.header {
+    position: absolute;
+    top: 13px;
+    left: 200px;
+    width: 740px;
+    padding-bottom: 30px;
+    border-bottom: 1px solid $gold;
+    z-index: 999;
+
+    &__wrapper {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    &__logo {
+        width: 88px;
+        height: 64px;
+    }
+    &__social {
+        display: flex;
+        gap: 30px;
+    }
+    &__social-item {
+        list-style: none;
+    }
+
+}

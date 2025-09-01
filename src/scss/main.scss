@@ -1,0 +1,30 @@
+
+// Libs
+
+@use "/src/scss/libs/modern-normalize.min.css";
+
+
+// Utils
+
+@use "/src/scss/utils/_variables"  as *;
+@use "/src/scss/utils/_mixins"  as *;
+
+
+// Base
+@use "/src/scss/base/_base";
+
+// Blocks
+@use "/src/scss/blocks/_header";
+@use "/src/scss/blocks/_hero";
+
+
+// Layout
+/* @use "/src/sass/layout/_header"; */
+
+// Components
+/* @use "/src/sass/components/_button"; */
+
+
+// Pages
+/* @use "/src/sass/pages/_home"; */
+
