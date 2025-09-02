@@ -1,24 +1,22 @@
 @use "/src/scss/utils/_variables.scss" as *;
 
 @mixin title {
-    color: $dark;
+    color: $white;
     font-style: normal;
-    font-weight: 500;
+    font-weight: 700;
     line-height: normal;
-    text-transform: uppercase;
-    text-align: center;
 }
 
 @mixin button {
     display: block;
-    padding: 0 10px;
+    padding: 27px 15px;
     background-color: transparent;
     border-radius: 2px;
-    border: 1px solid $dark;
+    border: 1px solid $gold;
     text-align: center;
-    color: $dark;
+    color: $white;
     font-style: normal;
-    font-weight: 400;
+    font-weight: 600;
     line-height: normal;
     text-transform: uppercase;
     text-decoration: none;

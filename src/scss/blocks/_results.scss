@@ -1,0 +1,17 @@
+@use "/src/scss/utils/_variables.scss" as *;
+
+
+.results {
+    padding: 0 141px 0 152px;
+
+    &__title {
+        font-size: 36px;
+        margin-bottom: 40px;
+    }
+
+    &__tabs {
+        display: flex;
+        border-top: 1px solid $gold;
+        margin-bottom: 88px;
+    }
+}

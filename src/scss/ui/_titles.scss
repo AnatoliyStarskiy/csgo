@@ -1,6 +1,22 @@
-/* @use "/src/sass/base/mixins.scss" as *;
+@use "/src/scss/utils/_variables"  as *;
+@use "/src/scss/utils/_mixins"  as *;
 
-.title-h1-italic {
+
+.title-h1 {
+    @include title;
+    font-size: 60px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.title-h2 {
+    @include title;
+    font-size: 60px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+/* .title-h1-italic {
     @include title;
     font-size: 24px;
     font-style: italic;
@@ -36,4 +52,4 @@
         font-size: 32px;
     }
 }
- */
+ */ 

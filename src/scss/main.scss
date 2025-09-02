@@ -13,9 +13,15 @@
 // Base
 @use "/src/scss/base/_base";
 
+// Ui
+
+@use "/src/scss/ui/_titles";
+@use "/src/scss/ui/_buttons";
+
 // Blocks
 @use "/src/scss/blocks/_header";
 @use "/src/scss/blocks/_hero";
+@use "/src/scss/blocks/_results";
 
 
 // Layout

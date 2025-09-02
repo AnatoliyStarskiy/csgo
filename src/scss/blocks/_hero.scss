@@ -2,27 +2,19 @@
 
 .hero {
     height: 100vh;
-    color: $white;
+    margin-bottom: 141px;
 
     &__slider {
+        position: relative;
+        width: 100%;
         height: 100vh;
     }
 
-    &__slide {
-        position: relative;
-        width: 100%;
-    }
-
-    &__bg {
-        position: absolute;
-        top: 0;
-        left: 0;
-        width: 100%;
-        height: 100%;
-        z-index: -1;
-    }
     &__content {
-        margin-top: 268px;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
     }
 
     &__game {
@@ -31,8 +23,47 @@
         margin-bottom: 35px;
     }
 
+    &__title {
+        margin-bottom: 25px;
+    }
+
     &__text {
+        display: block;
         width: 703px;
+        color: $white;
+        font-size: 18px;
         margin-bottom: 220px;
+    }
+
+    &__actions {
+        display: flex;
+        gap: 20px;
+    }
+
+    &__button {
+        padding: 12px 24px;
+        text-decoration: none;
+        transition: background-color 0.3s;
+    }
+
+    .swiper-pagination {
+        display: flex;
+        justify-content: center;
+        gap: 10px; // расстояние между точками
+        margin-top: 30px;
+        bottom: 30px;
+
+        .swiper-pagination-bullet {
+            width: 12px;
+            height: 12px;
+            background: $white;
+            border-radius: 50%;
+            opacity: 1; // убрать полупрозрачность
+            transition: all 0.3s ease;
+
+            &-active {
+                background: $gold; // активная точка (брендовый цвет)
+            }
+        }
     }
 }
